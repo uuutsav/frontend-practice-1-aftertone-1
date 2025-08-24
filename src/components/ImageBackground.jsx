@@ -6,7 +6,7 @@ const ImageBackground = () => {
     <>
       <div
         style={{ backgroundImage: `url(${bg1})` }}
-        className="relative h-[100vh] w-[100vw] bg-center font-std font-medium text-gray-300 ">
+        className="h-full w-full relative bg-center font-std font-medium text-gray-300 ">
         <div className='absolute h-full w-full flex flex-col justify-center items-center '>
           <div className='flex flex-col items-center'>
             <h1 className='text-6xl m-1 '>Aftertone</h1>
