@@ -37,7 +37,7 @@ function App() {
       {scroll ?
         <div className=' h-full w-[90vw] mb-[2vh] transition-all duration-150 text-gray-300 flex flex-col gap-[2vh]'>
           <div id="title" className='text-4xl font-semibold'>Breathing.</div>
-          <div id="info" className='flex flex-row justify-between text-2xl '>
+          <div id="info" className='flex flex-col md:flex-row justify-between text-2xl '>
             <div id="channel-info" className='flex flex-row gap-2'>
               <div id="dp" className='h-15 w-15 rounded-full overflow-hidden'><img src='dp.png' className='' ></img></div>
               <div id="channel">
@@ -48,8 +48,11 @@ function App() {
             </div>
             <div id="buttons" className='flex gap-2 my-1'>
               <div id="toggle-bg" className='bg-slate-600 px-3 py-1 flex rounded-full ' ><button>Toggle Bg</button></div>
-              <div id="cv-site" className='bg-slate-600 px-3 py-1 flex rounded-full '><button>CV Site</button></div>
-              <div id="hire-me" className='bg-slate-600 px-3 py-1 flex rounded-full '><button>Hire Me</button></div>
+              <div id="personal-contact" className='bg-slate-600 px-3 py-1 flex gap-1 rounded-full'>
+                <div id="cv-site" ><button>CV Site</button></div>
+                <div>|</div>
+                <div id="hire-me" ><button>Hire Me</button></div>
+              </div>
             </div>
           </div>
         </div>
