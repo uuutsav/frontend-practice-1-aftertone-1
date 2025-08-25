@@ -26,16 +26,16 @@ function App() {
 
 
   return (
-    <div className='min-h-[100vh] w-full flex flex-col justify-between items-center bg-black '>
+    <div className='h-[100vh] w-[100vw] flex flex-col items-center bg-black '>
       <div
         id='image-background-container'
-        className={`transition-all duration-150 ${scroll ? "h-[80vh] w-[90vw] mt-[2vh] rounded-4xl overflow-hidden " : "h-[100vh] w-[100vw] "} `
+        className={`transition-all duration-150 ${scroll ? "h-full w-[90vw] mt-[2vh]  rounded-4xl overflow-hidden " : "h-[100vh] w-[100vw] "} `
 
         }>
         <ImageBackground />
       </div>
       {scroll ?
-        <div className=' h-full w-[90vw] mb-[2vh] transition-all duration-150 text-gray-300 flex flex-col gap-[2vh]'>
+        <div className={` ${scroll ? 'flex' : 'hidden' } h-[20vh] w-[90vw] mb-[2vh] transition-all duration-150 text-gray-300 flex flex-col gap-[2vh]`}>
           <div id="title" className='text-4xl font-semibold'>Breathing.</div>
           <div id="info" className='flex flex-col md:flex-row justify-between text-2xl '>
             <div id="channel-info" className='flex flex-row gap-2'>
